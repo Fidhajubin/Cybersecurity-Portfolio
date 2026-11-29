@@ -67,6 +67,26 @@ Hands-on exercises covering:
 
 To be updated.
 
+
+## 📂 Cybersecurity Repositories
+
+### 🔹 Web Application Penetration Testing
+Hands-on web security labs covering authentication,
+session management, CSRF, vulnerability scanning and more.
+
+[View Repository](https://github.com/Fidhajubin/Web-pentesting-Labs)
+
+### 🔹 SOC Analyst Labs
+Practical exercises covering Linux, Windows,
+networking, log analysis and security monitoring.
+
+[View Repository](https://github.com/Fidhajubin/SOC-Analyst-Labs)
+
+### 🔹 Cybersecurity Portfolio
+My overall collection of practical cybersecurity
+labs, projects and technical documentation.
+
+[View Repository](https://github.com/Fidhajubin/Cybersecurity-Portfolio)
 ## 📫 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/fidha-jubin-2bb49526b?utm_source=share_via&utm_content=profile&utm_medium=member_ios
