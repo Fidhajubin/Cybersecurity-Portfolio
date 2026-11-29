@@ -54,6 +54,10 @@ Hands-on exercises covering:
 - Enumeration
 - Penetration Testing
 
+### INE Labs
+
+Hands-on cybersecurity labs and practical exercises covering Linux, Networking, Web Application Security, and Penetration Testing.
+
 ## 🚀 Projects
 
 1. Snort Intrusion detection and Prevention System (IDS)
@@ -67,28 +71,43 @@ Hands-on exercises covering:
 
 To be updated.
 
-
-## 📂 Cybersecurity Repositories
-
-### 🔹 Web Application Penetration Testing
-Hands-on web security labs covering authentication,
-session management, CSRF, vulnerability scanning and more.
-
-[View Repository](https://github.com/Fidhajubin/Web-pentesting-Labs)
-
-### 🔹 SOC Analyst Labs
-Practical exercises covering Linux, Windows,
-networking, log analysis and security monitoring.
-
-[View Repository](https://github.com/Fidhajubin/SOC-Analyst-Labs)
+## 📂 Explore My Repositories
 
 ### 🔹 Cybersecurity Portfolio
-My overall collection of practical cybersecurity
-labs, projects and technical documentation.
+My collection of hands-on cybersecurity labs, practical exercises, and technical documentation.
 
-[View Repository](https://github.com/Fidhajubin/Cybersecurity-Portfolio)
+🔗 [View Repository](https://github.com/Fidhajubin/Cybersecurity-Portfolio)
+
+### 🔹 SOC Analyst Labs
+Hands-on SOC exercises covering Linux, Windows, Networking, Log Analysis, and Security Monitoring.
+
+🔗 [View Repository](https://github.com/Fidhajubin/SOC-Analyst-Labs)
+
+### 🔹 Web Application Penetration Testing
+Practical web application security testing labs covering Authentication, Session Management, CSRF, Vulnerability Scanning, and other web security topics.
+
+🔗 [View Repository](https://github.com/Fidhajubin/Web-pentesting-Labs)
+
+### 🔹 Pentest Garage
+Hands-on penetration testing exercises covering Reconnaissance, Scanning, Enumeration, and Penetration Testing.
+
+🔗 [View Folder](https://github.com/Fidhajubin/Cybersecurity-Portfolio/tree/main/Pentest%20garage)
+
+### 🔹 INE Labs
+Hands-on cybersecurity labs and practical exercises completed through INE.
+
+🔗 [View Repository](https://github.com/Fidhajubin/Cybersecurity-Portfolio/tree/main/INE-LABS)
+
+### 🔹 TryHackMe
+Practical cybersecurity learning, hands-on challenges, and security exercises.
+
+🔗 [View Folder](https://github.com/Fidhajubin/Cybersecurity-Portfolio/tree/main/TryHackme)
+
+
 ## 📫 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/fidha-jubin-2bb49526b?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+
 - GitHub: https://github.com/Fidhajubin
+
 - Email: Fidhajubin155@gmail.com
