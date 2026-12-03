@@ -60,7 +60,13 @@ Hands-on cybersecurity labs and practical exercises covering Linux, Networking, 
 
 ## 🚀 Projects
 
-1. Snort Intrusion detection and Prevention System (IDS)
+### 🛡️ Snort - Network Intrusion Detection and Prevention System
+
+A team-based cybersecurity project focused on network traffic monitoring, intrusion detection, custom Snort rules, and security alert analysis.
+
+**Tools:** Snort 3, Kali Linux, VirtualBox
+
+🔗 [View Project Repository](https://github.com/Fidhajubin/Snort-IDS-IPS-Project)
 
 ## 🎓 Education
 
